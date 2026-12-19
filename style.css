@@ -1,0 +1,124 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background:#FCE4EC ;
+}
+.header {
+    background:#C9A66B;
+    color: #70404E;
+    text-align: center;
+    padding: 30px 15px;
+    display: block;
+}
+
+.header h1 {
+    font-size: 38px;
+    color: silver;
+    margin: 10px;
+}
+
+.header h2 {
+    font-size: 25px;
+    margin: 15px;
+    letter-spacing: 3px;
+}
+
+.welcome {
+    color: red;
+    letter-spacing: 4px;
+    font-size: larger;
+}
+
+.tagline {
+    color: #b61556;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.header hr {
+    width: 40%;
+    border: 1px solid silver;
+}
+
+.offer{
+    background: lightcoral;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    font-size: 18px;
+}
+.products-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 20px;
+    padding: 50px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.product-box{
+    width: 220 px;
+    height: 300px;
+}
+.card{
+    background: #FCE4EC;
+    width: 420px;
+    border-radius: 80px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 35px;
+    box-shadow: 0 0 48px rgb(134, 82, 82);
+}
+.card img{
+    width: 350px;
+    height: 300px;
+    object-fit: cover;
+}
+    .card h3{
+        margin: 10px;
+        color: red;
+    }
+    .old-price{
+        colour: brown;
+        text-decoration: line-through;
+    }
+.new-price{
+    color: brown;
+    font-weight: bold;
+    font-size: 22px;
+}
+.discount{
+    background: red;
+    color: #F8DDE5;
+    padding: 5px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 5px;
+}
+.date{
+    background: #FCE4EC;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+.card button{
+    background: #FCE4EC;
+    color: #F8DDE5;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.products-container {
+    flex: 1;
+}
+
+.footer {
+    background: #c52555;
+    color: white;
+    text-align: center;
+    padding:  20px;   
+}
